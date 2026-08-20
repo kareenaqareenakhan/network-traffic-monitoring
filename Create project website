@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Network Traffic Monitoring</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #f4f7fb;    
+            color: #222;
+        }
+
+        header {
+            background: #111827;
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 36px;
+        }
+
+        header p {
+            font-size: 18px;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1100px;
+            margin: 30px auto;
+        }
+
+        .cards {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            text-align: center;
+            width: 250px;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.12);
+        }
+
+        .card h2 {
+            font-size: 32px;
+            margin: 10px;
+        }
+
+        .section {
+            background: white;
+            margin-top: 25px;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+        }
+
+        .section h2 {
+            color: #111827;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            margin-top: 30px;
+            background: #111827;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Network Traffic Monitoring</h1>
+    <p>Network Traffic Analysis & Suspicious Traffic Detection</p>
+</header>
+
+<div class="container">
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Total Traffic</h3>
+            <h2>5532</h2>
+            <p>Traffic Records</p>
+        </div>
+
+        <div class="card">
+            <h3>Normal Traffic</h3>
+            <h2>--</h2>
+            <p>Normal Records</p>
+        </div>
+
+        <div class="card">
+            <h3>Suspicious Traffic</h3>
+            <h2>--</h2>
+            <p>Detected Records</p>
+        </div>
+
+    </div>
+
+    <div class="section">
+        <h2>Project Overview</h2>
+        <p>
+            This project monitors and analyzes network traffic to identify
+            normal and suspicious activities. The system helps in detecting
+            unusual network behavior and provides the results through a
+            simple dashboard.
+        </p>
+    </div>
+
+    <div class="section">
+        <h2>How It Works</h2>
+        <p>
+            Network Traffic → Data Collection → Data Cleaning →
+            Traffic Analysis → Suspicious Traffic Detection →
+            Dashboard
+        </p>
+    </div>
+
+    <div class="section">
+        <h2>Technologies Used</h2>
+        <p>
+            Python • Flask • HTML • CSS • JavaScript • Pandas •
+            Scikit-learn • SQLite
+        </p>
+    </div>
+
+    <div class="section">
+        <h2>Project Features</h2>
+        <ul>
+            <li>Network traffic monitoring</li>
+            <li>Traffic data analysis</li>
+            <li>Normal and suspicious traffic detection</li>
+            <li>Dashboard visualization</li>
+            <li>Simple and easy-to-understand results</li>
+        </ul>
+    </div>
+
+</div>
+
+<footer>
+    <p>Network Traffic Monitoring Project</p>
+</footer>
+
+</body>
+</html>
