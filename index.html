@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Network Traffic Monitoring</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="logo">NetGuard</div>
+      <div class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#dashboard">Dashboard</a>
+        <a href="#about">About</a>
+        <a href="#technology">Technology</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div>
+        <p class="tag">CYBER SECURITY PROJECT</p>
+        <h1>Network Traffic Monitoring</h1>
+        <p class="subtitle">
+          Monitor network traffic, analyze packets, and identify normal or suspicious activity
+          through a simple security dashboard.
+        </p>
+        <a class="button" href="#dashboard">View Dashboard</a>
+      </div>
+    </section>
+
+    <section id="dashboard" class="section">
+      <h2>Live Traffic Dashboard</h2>
+      <p class="section-text">Sample monitoring data for project demonstration.</p>
+
+      <div class="cards">
+        <div class="card">
+          <span>Total Packets</span>
+          <strong id="packets">1,250</strong>
+        </div>
+        <div class="card">
+          <span>Normal Traffic</span>
+          <strong id="normal">1,180</strong>
+        </div>
+        <div class="card">
+          <span>Suspicious Traffic</span>
+          <strong id="suspicious">70</strong>
+        </div>
+        <div class="card">
+          <span>System Status</span>
+          <strong class="status">Protected</strong>
+        </div>
+      </div>
+
+      <div class="panel">
+        <h3>Traffic Analysis</h3>
+        <div class="bars">
+          <div><span>Normal</span><div class="bar"><i style="width: 94%"></i></div><b>94%</b></div>
+          <div><span>Suspicious</span><div class="bar"><i style="width: 6%"></i></div><b>6%</b></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section light">
+      <h2>About the Project</h2>
+      <p>
+        This project is designed to monitor network traffic and detect unusual activity.
+        Traffic data is collected, cleaned, analyzed, and classified as normal or suspicious.
+        The results are displayed on a dashboard so that security teams can understand the
+        network condition quickly.
+      </p>
+
+      <div class="flow">
+        <span>Network Traffic</span><b>→</b>
+        <span>Collect Data</span><b>→</b>
+        <span>Analyze</span><b>→</b>
+        <span>Detect</span><b>→</b>
+        <span>Dashboard & Alert</span>
+      </div>
+    </section>
+
+    <section id="technology" class="section">
+      <h2>Technology Used</h2>
+      <div class="tech-grid">
+        <div>Python</div>
+        <div>Flask</div>
+        <div>HTML</div>
+        <div>CSS</div>
+        <div>JavaScript</div>
+        <div>Pandas</div>
+        <div>Scikit-learn</div>
+        <div>SQLite</div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Network Traffic Monitoring Project | Cyber Security</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
